@@ -1,4 +1,4 @@
-# JavaScript Reconnaissance & Analysis Toolkit
+# JavaScript Reconnaissance & Analysis Toolkit.
 
 ## 🎯 Purpose of the Toolkit
 Modern web applications are built heavily on client-side JavaScript. This means that API routes, hidden parameters, and sometimes even hardcoded secrets (API keys, AWS credentials) are exposed directly to the user if you know how to look for them.
